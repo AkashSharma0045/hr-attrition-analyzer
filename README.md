@@ -7,7 +7,7 @@ No private data needed: a built-in generator creates a realistic synthetic datas
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/hr-attrition-analyzer.git
+git clone https://github.com/AkashSharma0045/hr-attrition-analyzer.git
 cd hr-attrition-analyzer
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
